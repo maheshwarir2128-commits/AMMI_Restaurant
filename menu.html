@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — AMMI | Authentic Tamil & South Indian Cuisine</title>
+<meta name="description" content="Explore AMMI's full menu — breakfast, traditional banana-leaf meals, Chettinad specialities, breads, desserts and filter coffee. Filter by category or vegetarian preference.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%233B2A1E%22/><circle cx=%2250%22 cy=%2250%22 r=%2222%22 fill=%22none%22 stroke=%22%23B8935A%22 stroke-width=%224%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<header class="navbar is-scrolled">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-en">AMMI</span>
+      <span class="brand-ta">அம்மி</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="index.html#story">Our Story</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#offers">Offers</a>
+      <a href="index.html#gallery">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="index.html#reserve" class="btn btn-primary nav-cta">Reserve a Table</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-panel" id="mobile-panel">
+  <button class="mobile-close" aria-label="Close menu">×</button>
+  <a href="index.html">Home</a>
+  <a href="index.html#story">Our Story</a>
+  <a href="menu.html">Menu</a>
+  <a href="index.html#experience">Experience</a>
+  <a href="index.html#offers">Offers</a>
+  <a href="index.html#gallery">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="index.html#reserve" class="btn btn-primary">Reserve a Table</a>
+</div>
+
+<header class="page-header">
+  <div class="page-header-bg"><img src="https://images.unsplash.com/photo-1626132647523-66f3bf5beb3f?auto=format&fit=crop&w=1600&q=80" alt="Spread of traditional Tamil dishes" loading="lazy"></div>
+  <div class="container">
+    <p class="eyebrow">The Full Menu</p>
+    <h1>Every Dish Tells a Story</h1>
+    <p>From breakfast tiffin to Chettinad classics — ground fresh, cooked slow, served with pride. Prices shown are indicative placeholders and editable in one data file.</p>
+  </div>
+</header>
+
+<main id="main">
+<div class="container">
+
+  <div class="menu-toolbar">
+    <div class="filter-row" role="tablist" aria-label="Filter menu by category">
+      <button class="filter-chip is-active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="veg">Veg</button>
+      <button class="filter-chip" data-filter="nonveg">Non-Veg</button>
+      <button class="filter-chip" data-filter="breakfast">Breakfast</button>
+      <button class="filter-chip" data-filter="meals">Meals</button>
+      <button class="filter-chip" data-filter="starters">Starters</button>
+      <button class="filter-chip" data-filter="breads-rice">Breads &amp; Rice</button>
+      <button class="filter-chip" data-filter="desserts">Desserts</button>
+      <button class="filter-chip" data-filter="beverages">Beverages</button>
+    </div>
+    <a href="#" class="btn btn-outline-dark btn-sm" id="download-menu-top">Download Menu PDF</a>
+  </div>
+
+  <!-- BREAKFAST -->
+  <h2 class="menu-section-title" id="cat-breakfast">காலை உணவு · Breakfast</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Idli <span style="font-family:var(--font-tamil); font-size:.9rem; color:var(--charcoal-70);">இட்லி</span></p><p class="menu-item-desc">Steamed rice cakes, served with sambar and coconut chutney.</p></div>
+      <p class="menu-item-price">₹120</p>
+    </div>
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Medhu Vadai <span class="spice">●</span></p><p class="menu-item-desc">Crisp lentil doughnuts with a soft, spiced centre.</p></div>
+      <p class="menu-item-price">₹130</p>
+    </div>
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Ghee Roast Dosa</p><p class="menu-item-desc">Fermented rice crepe, brushed with clarified butter, cooked to a crisp.</p></div>
+      <p class="menu-item-price">₹170</p>
+    </div>
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Masala Dosa <span class="spice">●</span></p><p class="menu-item-desc">Golden crepe filled with a lightly spiced potato masala.</p></div>
+      <p class="menu-item-price">₹180</p>
+    </div>
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Pongal</p><p class="menu-item-desc">Rice and moong dal simmered with pepper, cumin and cashew, finished with ghee.</p></div>
+      <p class="menu-item-price">₹140</p>
+    </div>
+    <div class="menu-item" data-cat="breakfast veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Paniyaram</p><p class="menu-item-desc">Bite-sized fermented batter dumplings, pan-roasted with mustard and curry leaf.</p></div>
+      <p class="menu-item-price">₹150</p>
+    </div>
+  </div>
+
+  <!-- STARTERS -->
+  <h2 class="menu-section-title" id="cat-starters">தொடக்க உணவு · Starters</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="starters veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Sundal <span class="spice">●</span></p><p class="menu-item-desc">Steamed chickpeas tossed with coconut, mustard and curry leaf.</p></div>
+      <p class="menu-item-price">₹160</p>
+    </div>
+    <div class="menu-item" data-cat="starters veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Vegetable Bajji <span class="spice">●</span></p><p class="menu-item-desc">Sliced vegetables in a spiced gram-flour batter, fried till golden.</p></div>
+      <p class="menu-item-price">₹190</p>
+    </div>
+    <div class="menu-item" data-cat="starters veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Mysore Bonda <span class="spice">●</span></p><p class="menu-item-desc">Fluffy fritters of seasoned urad batter, deep-fried and served hot.</p></div>
+      <p class="menu-item-price">₹170</p>
+    </div>
+    <div class="menu-item" data-cat="starters nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Pepper Chicken Dry <span class="spice">●●●</span></p><p class="menu-item-desc">Chettinad-style chicken tossed in cracked pepper and curry leaf.</p></div>
+      <p class="menu-item-price">₹340</p>
+    </div>
+    <div class="menu-item" data-cat="starters nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Fish Fry <span class="spice">●●</span></p><p class="menu-item-desc">Coastal-spiced fish, shallow fried in gingelly oil. <em>Contains fish.</em></p></div>
+      <p class="menu-item-price">₹380</p>
+    </div>
+  </div>
+
+  <!-- TRADITIONAL MEALS -->
+  <h2 class="menu-section-title" id="cat-meals">மதிய விருந்து · Traditional Meals</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="meals veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Banana Leaf Grand Meals</p><p class="menu-item-desc">Rice with sambar, rasam, kootu, poriyal, curd and payasam — served the traditional way.</p></div>
+      <p class="menu-item-price">₹420</p>
+    </div>
+    <div class="menu-item" data-cat="meals veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>South Indian Sambar Rice</p><p class="menu-item-desc">Steamed rice with lentil and vegetable sambar, ghee and appalam.</p></div>
+      <p class="menu-item-price">₹220</p>
+    </div>
+    <div class="menu-item" data-cat="meals veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Rasam Rice</p><p class="menu-item-desc">Peppery tamarind broth over steamed rice, finished with ghee.</p></div>
+      <p class="menu-item-price">₹190</p>
+    </div>
+    <div class="menu-item" data-cat="meals veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Kara Kuzhambu <span class="spice">●●</span></p><p class="menu-item-desc">Tangy tamarind gravy with roasted spices and shallots.</p></div>
+      <p class="menu-item-price">₹210</p>
+    </div>
+    <div class="menu-item" data-cat="meals veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Curd Rice</p><p class="menu-item-desc">Cooling yoghurt rice tempered with mustard, curry leaf and pomegranate.</p></div>
+      <p class="menu-item-price">₹170</p>
+    </div>
+  </div>
+
+  <!-- NON-VEG -->
+  <h2 class="menu-section-title" id="cat-nonveg">அசைவம் · Non-Vegetarian</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Chettinad Chicken Curry <span class="spice">●●●</span></p><p class="menu-item-desc">Slow-cooked chicken in a roasted Chettinad spice blend.</p></div>
+      <p class="menu-item-price">₹360</p>
+    </div>
+    <div class="menu-item" data-cat="nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Mutton Kuzhambu <span class="spice">●●</span></p><p class="menu-item-desc">Country-style mutton gravy, simmered for hours with fresh masala.</p></div>
+      <p class="menu-item-price">₹460</p>
+    </div>
+    <div class="menu-item" data-cat="nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Kari Dosai <span class="spice">●●</span></p><p class="menu-item-desc">Crisp dosa layered with a flavourful minced-meat masala.</p></div>
+      <p class="menu-item-price">₹260</p>
+    </div>
+    <div class="menu-item" data-cat="nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Country Chicken Roast <span class="spice">●●</span></p><p class="menu-item-desc">Free-range chicken roasted in a dry, aromatic masala.</p></div>
+      <p class="menu-item-price">₹400</p>
+    </div>
+  </div>
+
+  <!-- BREADS & RICE -->
+  <h2 class="menu-section-title" id="cat-breads-rice">Breads &amp; Rice</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="breads-rice veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Parotta</p><p class="menu-item-desc">Layered, flaky flatbread, hand-flattened and pan-toasted.</p></div>
+      <p class="menu-item-price">₹60</p>
+    </div>
+    <div class="menu-item" data-cat="breads-rice veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Idiyappam</p><p class="menu-item-desc">Steamed rice-noodle nests, served with coconut milk stew.</p></div>
+      <p class="menu-item-price">₹150</p>
+    </div>
+    <div class="menu-item" data-cat="breads-rice nonveg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot nonveg-dot" aria-hidden="true"></span>Seeraga Samba Biryani <span class="spice">●●</span></p><p class="menu-item-desc">Fragrant short-grain rice biryani layered with slow-cooked mutton.</p></div>
+      <p class="menu-item-price">₹380</p>
+    </div>
+    <div class="menu-item" data-cat="breads-rice veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Vegetable Biryani <span class="spice">●</span></p><p class="menu-item-desc">Seasonal vegetables and seeraga samba rice, cooked dum-style.</p></div>
+      <p class="menu-item-price">₹280</p>
+    </div>
+  </div>
+
+  <!-- DESSERTS -->
+  <h2 class="menu-section-title" id="cat-desserts">Desserts</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="desserts veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Elaneer Payasam</p><p class="menu-item-desc">Chilled tender-coconut and milk pudding, delicately sweetened.</p></div>
+      <p class="menu-item-price">₹160</p>
+    </div>
+    <div class="menu-item" data-cat="desserts veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Ada Pradhaman</p><p class="menu-item-desc">Rice-flake and jaggery payasam, simmered in coconut milk.</p></div>
+      <p class="menu-item-price">₹170</p>
+    </div>
+    <div class="menu-item" data-cat="desserts veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Palkova</p><p class="menu-item-desc">Slow-reduced milk sweet, finished with cardamom.</p></div>
+      <p class="menu-item-price">₹140</p>
+    </div>
+  </div>
+
+  <!-- BEVERAGES -->
+  <h2 class="menu-section-title" id="cat-beverages">Beverages</h2>
+  <div class="menu-list">
+    <div class="menu-item" data-cat="beverages veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Filter Coffee</p><p class="menu-item-desc">Freshly brewed South Indian filter coffee, served in the traditional davara-tumbler.</p></div>
+      <p class="menu-item-price">₹90</p>
+    </div>
+    <div class="menu-item" data-cat="beverages veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Nannari Sherbet</p><p class="menu-item-desc">Cooling sarsaparilla-root sherbet, a village-style summer favourite.</p></div>
+      <p class="menu-item-price">₹110</p>
+    </div>
+    <div class="menu-item" data-cat="beverages veg">
+      <div class="menu-item-info"><p class="menu-item-name"><span class="veg-dot" aria-hidden="true"></span>Buttermilk</p><p class="menu-item-desc">Spiced yoghurt buttermilk with curry leaf and ginger.</p></div>
+      <p class="menu-item-price">₹80</p>
+    </div>
+  </div>
+
+  <div class="menu-download">
+    <div>
+      <h3>Take the Full Menu With You</h3>
+      <p>Download a printable PDF of our complete menu, including seasonal specials.</p>
+    </div>
+    <a href="#" id="download-menu" class="btn btn-primary">Download Menu PDF</a>
+  </div>
+
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-en">AMMI</span>
+        <p class="brand-ta">அம்மி</p>
+        <p class="footer-tagline">From Our Ammi to Your Table.</p>
+        <div class="social-row">
+          <a href="#" aria-label="AMMI on Instagram">IG</a>
+          <a href="#" aria-label="AMMI on Facebook">FB</a>
+          <a href="#" aria-label="AMMI on YouTube">YT</a>
+        </div>
+      </div>
+      <div class="footer">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#story">Our Story</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+        </ul>
+      </div>
+      <div class="footer">
+        <h4>Visit</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#offers">Offers</a></li>
+          <li><a href="index.html#gallery">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="index.html#reserve">Reserve a Table</a></li>
+        </ul>
+      </div>
+      <div class="footer">
+        <h4>Stay Connected With AMMI</h4>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AMMI. All rights reserved.</span>
+      <span><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating-actions">
+  <a href="https://wa.me/919876543210" class="fa-whatsapp" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">💬</a>
+  <a href="index.html#reserve" class="fa-reserve" aria-label="Reserve a table">🍽️</a>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+  // Menu filtering
+  const chips = document.querySelectorAll('.filter-chip');
+  const items = document.querySelectorAll('.menu-item');
+  chips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      chips.forEach(c => c.classList.remove('is-active'));
+      chip.classList.add('is-active');
+      const filter = chip.dataset.filter;
+      items.forEach(item => {
+        const cats = item.dataset.cat.split(' ');
+        const show = filter === 'all' || cats.includes(filter);
+        item.hidden = !show;
+      });
+      // hide empty section headers
+      document.querySelectorAll('.menu-section-title').forEach(title => {
+        let el = title.nextElementSibling;
+        const visible = el && [...el.children].some(c => !c.hidden);
+        title.style.display = visible ? '' : 'none';
+        if (el) el.style.display = visible ? '' : 'none';
+      });
+    });
+  });
+
+  // Menu PDF download placeholder — informs the owner where to wire a real file
+  ['download-menu', 'download-menu-top'].forEach(id => {
+    document.getElementById(id)?.addEventListener('click', (e) => {
+      e.preventDefault();
+      alert('Add your menu PDF at /assets/ammi-menu.pdf and update this button\'s href to enable downloads.');
+    });
+  });
+</script>
+</body>
+</html>
